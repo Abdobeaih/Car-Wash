@@ -119,9 +119,7 @@ export class SeedService implements OnApplicationBootstrap {
     // Seed users are created only from explicit SEED_* environment variables.
     // There are no default credentials; never add fallbacks here.
     if (!adminEmail || !adminPassword) {
-      this.logger.warn(
-        'SEED_ADMIN_EMAIL/SEED_ADMIN_PASSWORD are not set. Skipping user seeding.',
-      );
+      this.logger.warn('SEED_ADMIN_EMAIL/SEED_ADMIN_PASSWORD are not set. Skipping user seeding.');
       return;
     }
 
@@ -153,9 +151,7 @@ export class SeedService implements OnApplicationBootstrap {
     if (!customerExists) {
       const customerPassword = this.configService.get<string>('SEED_CUSTOMER_PASSWORD');
       if (!customerPassword) {
-        this.logger.warn(
-          'SEED_CUSTOMER_PASSWORD is not set. Skipping customer seeding.',
-        );
+        this.logger.warn('SEED_CUSTOMER_PASSWORD is not set. Skipping customer seeding.');
         return;
       }
       await this.userModel.create({
