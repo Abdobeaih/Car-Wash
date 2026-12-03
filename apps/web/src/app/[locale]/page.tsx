@@ -230,8 +230,8 @@ export default async function HomePage() {
               className="hidden select-none justify-self-center text-center font-display text-[9rem] font-semibold leading-none text-white/10 lg:block"
               aria-hidden="true"
             >
-              <span className="block text-aqua-400/80">Car</span>
-              <span className="block">Care</span>
+              <span className="block text-aqua-400/80 before:content-[attr(data-t)]" data-t="Car" />
+              <span className="block before:content-[attr(data-t)]" data-t="Care" />
             </div>
           </div>
         </div>

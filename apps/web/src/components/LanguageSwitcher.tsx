@@ -29,7 +29,7 @@ export default function LanguageSwitcher({ className = '' }: { className?: strin
       type="button"
       onClick={toggle}
       className={`inline-flex items-center justify-center gap-1.5 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-medium text-gray-700 shadow-sm transition hover:border-gray-300 hover:bg-gray-50 hover:text-gray-900 ${className}`}
-      aria-label={locale === 'en' ? 'Switch to Arabic' : 'Switch to English'}
+      aria-label={locale === 'en' ? 'العربية, switch to Arabic' : 'English, switch to English'}
       aria-busy={isPending}
       disabled={isPending}
     >
